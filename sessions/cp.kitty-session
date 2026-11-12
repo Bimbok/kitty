@@ -1,0 +1,8 @@
+
+new_tab nvim cp
+cd /home/bimbok/shared/code/cpp/
+launch fish -c "nvim"
+
+new_tab shell
+cd /home/bimbok/shared/code/cpp/
+launch fish

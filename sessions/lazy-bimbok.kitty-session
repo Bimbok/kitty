@@ -1,0 +1,9 @@
+# ==============================================================================
+# Starter Session: lazy-panda
+# The cozy home base before launching into intense coding sessions.
+# ==============================================================================
+
+# Tab 1: Clean interactive terminal prompt
+new_tab shell
+cd ~
+launch fish

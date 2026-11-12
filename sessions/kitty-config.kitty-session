@@ -1,0 +1,19 @@
+
+# Kitty session: Tide-island development workflow
+# Start with: kitty --session /mnt/data/Tide-island.kitty-session
+
+new_tab agy kitty-config
+cd /home/bimbok/.config/kitty
+launch fish -c "agy --conversation=24a7cc3b-7805-452c-988e-ac698a4817c9"
+
+new_tab nvim kitty-config
+cd /home/bimbok/.config/kitty
+launch --title nvim nvim
+
+new_tab shell
+cd /home/bimbok/.config/kitty
+launch fish
+
+new_tab fyzenor
+cd /home/bimbok/.config/kitty
+launch fish -c fm

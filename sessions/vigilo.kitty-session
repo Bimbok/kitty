@@ -1,0 +1,27 @@
+
+
+new_tab agy vigilo
+cd /home/bimbok/shared/code/working_on/vigilo
+launch fish -c "agy --conversation=a3489537-db0e-4c6d-83b0-1fb48a4a28e6"
+
+new_tab nvim  vigilo
+cd /home/bimbok/shared/code/working_on/vigilo
+launch fish -c "nvim"
+
+new_tab server
+cd /home/bimbok/shared/code/working_on/vigilo
+layout splits
+
+launch fish -c "wz"
+launch --location=vsplit fish
+launch --location=vsplit fish
+launch --location=vsplit fish
+launch --location=hsplit fish
+
+new_tab shell
+cd /home/bimbok/shared/code/working_on/vigilo
+launch fish
+
+new_tab fyzenor
+cd /home/bimbok/shared/code/working_on/vigilo
+launch fish -c fyzenor

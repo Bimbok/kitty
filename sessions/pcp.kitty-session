@@ -1,0 +1,17 @@
+
+
+new_tab agy pcp
+cd /home/bimbok/shared/code/working_on/model/
+launch fish -c "agy --conversation=b7bf06bf-109e-4d1f-9210-24c288850247"
+
+new_tab nvim pcp
+cd /home/bimbok/shared/code/working_on/model/
+launch fish -c "nvim"
+
+new_tab test
+cd /home/bimbok/shared/code/working_on/model/
+launch fish
+
+new_tab fyzenor
+cd /home/bimbok/shared/code/working_on/model/
+launch fish -c fyzenor
