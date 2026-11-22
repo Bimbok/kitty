@@ -1,0 +1,17 @@
+
+
+new_tab agy mini-portfolio
+cd /home/bimbok/shared/code/working_on/mini-portfolio/
+launch fish -c "agy --conversation=343f0b83-0ae4-49ca-8e36-91b238f4b6f8"
+
+new_tab nvim mini-portfolio
+cd /home/bimbok/shared/code/working_on/mini-portfolio/
+launch fish -c "nvim"
+
+new_tab server
+cd /home/bimbok/shared/code/working_on/mini-portfolio/
+launch fish
+
+new_tab fyzenor
+cd /home/bimbok/shared/code/working_on/mini-portfolio/
+launch fish -c fyzenor

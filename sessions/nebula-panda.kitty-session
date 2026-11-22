@@ -4,7 +4,7 @@ cd /home/bimbok/shared/code/working_on/DriveStreamer
 launch fish -c "agy --conversation=61848bc4-6d12-49f2-8951-0694dbd74091"
 
 new_tab nvim fyzenor
-cd /home/bimbok/shared/code/working_on/DriveStreamer
+cd ~/shared/code/working_on/fyzenor/
 launch fish -c "nvim"
 
 new_tab server
