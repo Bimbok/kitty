@@ -1,26 +1,22 @@
 
 
-new_tab agy vigilo
+new_tab agy vigilo-theory
 cd /home/bimbok/shared/code/working_on/vigilo
-launch fish -c "agy --conversation=a3489537-db0e-4c6d-83b0-1fb48a4a28e6"
+launch fish -c "agy --conversation=0b40461b-ad52-41e7-a53e-8b1e5521ba75"
 
 new_tab agy vigilo-new
 cd /home/bimbok/shared/code/working_on/vigilo
-launch fish -c "agy --conversation=d19b9b2e-5fc7-4c59-8ff8-346ed32b9a01"
+launch fish -c "agy --conversation=e00319b2-abaf-4660-81af-803e9e5303ae"
 
-new_tab nvim  vigilo
+new_tab nvim vigilo
 cd /home/bimbok/shared/code/working_on/vigilo
 launch fish -c "nvim"
 
 new_tab server
 cd /home/bimbok/shared/code/working_on/vigilo-edge-api/
-launch --location=vsplit fish -c wz
-cd /home/bimbok/shared/code/working_on/vigilo-user-interface/
-launch --location=hsplit fish -c wz
-cd /home/bimbok/shared/code/working_on/vigilo-edge-api/
 launch --location=vsplit fish
-cd /home/bimbok/shared/code/working_on/vigilo-user-interface/
-launch --location=hsplit fish
+cd /home/bimbok/shared/code/working_on/vigilo-android/
+launch fish
 
 new_tab shell
 cd /home/bimbok/shared/code/working_on/vigilo

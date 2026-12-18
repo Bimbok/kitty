@@ -1,0 +1,17 @@
+
+new_tab agy start
+cd /home/bimbok/shared/code/working_on/Start/
+launch fish -c "agy --conversation=f08948e1-6bcf-44a8-a0ac-4e59d0ceeb1f"
+
+new_tab nvim start
+cd /home/bimbok/shared/code/working_on/Start/
+launch --title nvim nvim
+
+new_tab shell
+cd /home/bimbok/shared/code/working_on/Start/
+launch fish
+
+
+new_tab fyzenor
+cd /home/bimbok/shared/code/working_on/Start/
+launch fish -c fm

@@ -7,3 +7,8 @@
 new_tab shell
 cd ~
 launch fish
+
+new_tab fyzenor
+cd ~
+launch fish -c fm
+

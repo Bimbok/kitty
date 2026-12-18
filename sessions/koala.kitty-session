@@ -1,0 +1,22 @@
+
+new_tab agy koala
+cd /home/bimbok/shared/code/working_on/koala/
+launch fish -c "agy --conversation=7a66e8cd-a65f-4767-b3cf-3c053f7d37a1"
+
+new_tab OC koala
+cd /home/bimbok/shared/code/working_on/koala/
+launch fish -c "opencode -s ses_d88713319ffeowOYDTE35mUjHY"
+
+
+new_tab nvim koala
+cd /home/bimbok/shared/code/working_on/koala/
+launch fish -c "nvim"
+
+new_tab shell
+cd /home/bimbok/shared/code/working_on/koala/
+launch fish
+
+new_tab fyzenor
+cd /home/bimbok/shared/code/working_on/koala/
+launch fish -c fyzenor
+
