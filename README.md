@@ -143,7 +143,7 @@ kitty @ load-config
 | :---: | :---: |
 | **Startup Session** | `startup_session` is currently commented out in `kitty.conf`; uncomment to boot directly into a session |
 | **Custom Shaders** | `custom_shaders cursor-trail-lightning` is kept commented out for optional experimentation |
-| **Color Updates** | Replace `colors.conf` with any Matugen or template output matching Kitty's color keys |
+| **Color Updates** | `colors.conf` is generated dynamically by [Bimbok/matugen](https://github.com/Bimbok/matugen) (`pkill -SIGUSR1 kitty`) |
 
 ---
 
