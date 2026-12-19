@@ -266,7 +266,7 @@ build_menu_rows() {
 # ------------------------------------------------------------------------------
 # Modal Interactive Loop (Vim normal / insert modes)
 # ------------------------------------------------------------------------------
-mode="insert"
+mode="normal"
 
 while true; do
   menu_lines="$(build_menu_rows || true)"

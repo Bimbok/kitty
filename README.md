@@ -61,7 +61,7 @@ Loaded via `include colors.conf` and designed to swap cleanly with dynamically g
 | :---: | :---: |
 | **Unified List** | Combines live open sessions (`ACTIVE` / `RUNNING`) and saved `*.kitty-session` files |
 | **Live Preview** | Right-hand preview pane displays active tabs, working directories, commands, or session file contents |
-| **Modal Interface** | Opens in `INSERT` mode to fuzzy-filter; press `Esc` for `NORMAL` mode (`j`/`k` navigate, `i` filter, `d` close, `q`/`Esc` quit) |
+| **Modal Interface** | Opens in `NORMAL` mode (`j`/`k` navigate, `Enter` switch/launch, `d` close, `i` filter, `q`/`Esc` quit); in `INSERT` mode, type to filter, `Ctrl + D` closes, `Esc` returns to `NORMAL` |
 | **Tab Isolation** | `tab_bar_filter session:~` keeps tabs scoped strictly to the currently active session |
 | **Clean Handoff** | Automatically closes unused blank startup tabs after switching to a session |
 | **Requirements** | `fzf`, `jq`, and `kitty` with remote control socket enabled |
@@ -76,6 +76,7 @@ Loaded via `include colors.conf` and designed to swap cleanly with dynamically g
 | `colors.conf` | Active color definitions included by `kitty.conf` |
 | `tab_bar.py` | Custom Python tab bar rendering the session name badge and powerline tabs |
 | `scripts/kitty-session-picker.sh` | Interactive `fzf` + `jq` modal session picker and closer |
+| `scripts/toggle-tab-bar.sh` | Toggles tab bar visibility (`hidden` / configured) for full-height terminal mode |
 | `sessions/` | Saved `*.kitty-session` workspace definitions (`cp`, `fyzenor`, `kitty-config`, `koala`, `lazy-bimbok`, `mini-portfolio`, `nebula-panda`, `pcp`, `pingu`, `start`, `tide-island`, `vigilo`) |
 | `Sample/preview.jpg` | Current README preview screenshot |
 
@@ -95,6 +96,7 @@ Loaded via `include colors.conf` and designed to swap cleanly with dynamically g
 | `Alt + T` | Open new tab in current working directory |
 | `Alt + W` | Close current tab |
 | `Alt + 1..0` | Jump to tab `1` through `10` |
+| `Ctrl + Shift + B` | Toggle tab bar visibility (full terminal height) |
 | `kitty_mod + G` or `Ctrl + Space` then `S` | Launch interactive session picker overlay |
 | `kitty_mod + /` or `Ctrl + Space` then `/` | Toggle previous / alternate session |
 | `Ctrl + Space` then `N` | Open native Kitty `goto_session` browser |
@@ -124,12 +126,12 @@ git clone -b arch https://github.com/Bimbok/kitty.git ~/.config/kitty
 
 <div align="center">
 
-Ensure the session picker script is executable and reload Kitty if it is already running.
+Ensure the helper scripts are executable and reload Kitty if it is already running.
 
 </div>
 
 ```bash
-chmod +x ~/.config/kitty/scripts/kitty-session-picker.sh
+chmod +x ~/.config/kitty/scripts/*.sh
 kitty @ load-config
 ```
 
